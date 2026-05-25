@@ -30,7 +30,7 @@ namespace ovoshi.Controllers
         {
 
             
-           var veggies = GetVegetables().OrderBy(v => v.Name).ToList(); //сорт по алфавиту.
+           var veggies = GetVegetables().OrderBy(v => v.Name).ToList();
 
             return View(veggies);
         }
