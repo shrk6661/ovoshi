@@ -1,0 +1,19 @@
+﻿@model IEnumerable<ovoshi.Models.Vegetable>
+
+<h2>Отсортированный список овощей (таблица)</h2>
+
+<table border="1" cellpadding="5">
+    <thead>
+        <tr>
+            <th>Название овоща</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Name</td>
+            </tr>
+        }
+    </tbody>
+</table>

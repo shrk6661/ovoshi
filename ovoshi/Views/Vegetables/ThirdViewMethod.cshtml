@@ -1,0 +1,14 @@
+﻿@model IEnumerable<System.Linq.IGrouping<string, ovoshi.Models.Vegetable>>
+
+<h2>Овощи, сгруппированные по первой букве</h2>
+
+@foreach (var group in Model)  //perebor po gruppam
+{
+    <h3>Буква: @group.Key</h3> //poly4enie 1 bykvi
+    <ul>
+        @foreach (var item in group) //perebor dl9 viv0da vsex ovoshei
+        {
+            <li>@item.Name</li>
+        }
+    </ul>
+}
